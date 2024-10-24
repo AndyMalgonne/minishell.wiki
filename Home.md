@@ -1,2 +1,2 @@
-*Git commands
-*Coucou
+* Git commands
+* Coucou
